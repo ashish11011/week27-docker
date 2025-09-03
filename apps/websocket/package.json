@@ -1,0 +1,20 @@
+{
+  "name": "websocket",
+  "module": "index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bun tsc -b",
+    "start": "bun run dist/index.js",
+    "dev": "bun run build && bun run start"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "db":"*"
+  }
+}
